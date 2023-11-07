@@ -4,9 +4,10 @@ I have used option Minimal SPIFFS (large apps with OTA)
 ### Files in filesystem 
 in data folder of sketch is example 
 wificonf.json 
-`{
 
-	"ssid": "Wifinet",
+`
+
+	{"ssid": "Wifinet",
 
 	"pwd": "WifiPwd",
 
@@ -22,10 +23,7 @@ wificonf.json
 
  	"maxpwm" : 255,
 
-	"minpwm" : 100
-
-}
-`
+	"minpwm" : 100}`
 
 **ssid**-  WIFI Network to connect
 
